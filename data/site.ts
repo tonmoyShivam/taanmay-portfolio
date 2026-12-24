@@ -27,7 +27,7 @@ export const site = {
     email: "mailto:tonmoyshivam10@gmail.com",
     resume: "/resume.pdf",
   },
-  url: process.env.NEXT_PUBLIC_SITE_URL || "https://tonmoyshivam.vercel.app",
+  url: process.env.NEXT_PUBLIC_SITE_URL || "https://taanmay-portfolio.vercel.app",
 } as const;
 
 export const navLinks = [
