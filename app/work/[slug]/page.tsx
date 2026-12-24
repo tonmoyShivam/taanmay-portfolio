@@ -86,7 +86,7 @@ export default async function ProjectDetailPage({ params }: Props) {
               GitHub <ArrowUpRight size={16} aria-hidden />
             </Link>
           )}
-          {project.live ? (
+          {project.live && (
             <Link
               href={project.live}
               target="_blank"
@@ -95,8 +95,6 @@ export default async function ProjectDetailPage({ params }: Props) {
             >
               Live Demo <ArrowUpRight size={16} aria-hidden />
             </Link>
-          ) : (
-            <span className="meta">Live Demo — [PLACEHOLDER]</span>
           )}
         </div>
       </div>
