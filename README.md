@@ -35,4 +35,4 @@ Without these, the form validates client-side and returns a clear server message
 
 ## Content
 
-Edit TypeScript data under `data/` (projects, experience, skills, certifications, achievements). Sample/placeholder items are marked in the UI.
+Edit TypeScript data under `data/` (projects, experience, skills). Sample/placeholder items are marked in the UI.
