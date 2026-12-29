@@ -22,7 +22,7 @@ export const experience: ExperienceItem[] = [
   },
   {
     id: "gyanx",
-    year: "2025",
+    year: "Jun 2026 – Aug 2026",
     role: "Software Engineering Technician (Cloud & AI)",
     organization: "GyanX — EdTech Platform",
     description:
