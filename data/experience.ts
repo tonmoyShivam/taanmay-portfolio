@@ -12,7 +12,7 @@ export const experience: ExperienceItem[] = [
   {
     id: "virtusa",
     year: "Sep 2026 – Dec 2026",
-    role: "Cloud Intern",
+    role: "Technology Intern (Cloud)",
     organization: "Virtusa Consulting Services Pvt Ltd",
   },
   {
