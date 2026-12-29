@@ -291,7 +291,7 @@ export const projects: Project[] = [
     title: "Job Bot",
     shortDescription:
       "A Python assistant that reads a resume, finds matching internships and entry-level jobs, scores them and helps apply.",
-    technologies: ["Python", "Playwright", "SQLite", "TF-IDF", "Claude API"],
+    technologies: ["Python", "Playwright", "SQLite", "TF-IDF", "LLM API"],
     github: "https://github.com/tonmoyShivam/job-bot",
     caseStudy: {
       overview:
@@ -302,7 +302,7 @@ export const projects: Project[] = [
         "Collect listings from several sources, filter out poor fits, score the rest from 0 to 100 and work through the best matches within daily limits.",
       architecture:
         "Resume parsing feeds a search, filter and scoring pipeline. Playwright handles forms, SQLite keeps the history, and reports are written as HTML and CSV.",
-      technology: ["Python", "Playwright", "SQLite", "TF-IDF", "Claude API"],
+      technology: ["Python", "Playwright", "SQLite", "TF-IDF", "LLM API"],
       implementation:
         "Built one module per job source, skill and text-similarity scoring, a dry-run mode and form filling that skips a job when a required question can't be answered from the profile.",
       results:
