@@ -1,3 +1,5 @@
+import Link from "next/link";
+import { ArrowUpRight } from "lucide-react";
 import { experience } from "@/data/experience";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { Reveal } from "@/components/ui/Reveal";
@@ -28,6 +30,11 @@ export function ExperienceSection() {
                 )}
                 {item.technologies && (
                   <p className="meta mt-4">{item.technologies.join(" · ")}</p>
+                )}
+                {item.project && (
+                  <Link href={item.project.href} className="text-link mt-5 no-underline">
+                    View {item.project.title} <ArrowUpRight size={16} aria-hidden />
+                  </Link>
                 )}
               </li>
             </Reveal>

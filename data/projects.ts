@@ -252,12 +252,12 @@ export const projects: Project[] = [
     number: "08",
     title: "TicketDesk",
     shortDescription:
-      "An IT support ticket tracker with its AWS infrastructure written as code. Built in a team of three.",
+      "An IT support ticket tracker with its AWS infrastructure written as code. Built for a three-person team proof of concept during an internship at Virtusa.",
     technologies: ["Python", "FastAPI", "AWS", "Terraform", "PostgreSQL", "Docker"],
     github: "https://github.com/tonmoyShivam/TicketDesk",
     caseStudy: {
       overview:
-        "A team proof of concept by Taanmay Shivam, Bishwadeep Ghosh and Asmit Srivastava: a support ticket app together with the AWS setup needed to run it.",
+        "A team proof of concept from an internship at Virtusa, by Taanmay Shivam, Bishwadeep Ghosh and Asmit Srivastava: a support ticket app together with the AWS setup needed to run it.",
       problem:
         "Support requests need clear ownership and status, on infrastructure that can be rebuilt reliably and kept secure.",
       solution:

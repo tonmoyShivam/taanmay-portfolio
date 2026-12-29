@@ -5,6 +5,7 @@ export type ExperienceItem = {
   organization: string;
   description?: string;
   technologies?: string[];
+  project?: { title: string; href: string };
   sample?: boolean;
 };
 
@@ -14,6 +15,10 @@ export const experience: ExperienceItem[] = [
     year: "Sep 2026 – Dec 2026",
     role: "Technology Intern (Cloud)",
     organization: "Virtusa Consulting Services Pvt Ltd",
+    description:
+      "Built TicketDesk for a three-person team proof of concept in cloud and DevOps: an IT support ticket app with its AWS infrastructure written in Terraform and deployment automated through GitHub Actions.",
+    technologies: ["AWS", "Terraform", "Docker", "Python", "FastAPI", "PostgreSQL", "GitHub Actions"],
+    project: { title: "TicketDesk", href: "/work/ticketdesk" },
   },
   {
     id: "openx",
