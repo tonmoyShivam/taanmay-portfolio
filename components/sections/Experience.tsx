@@ -23,8 +23,12 @@ export function ExperienceSection() {
                 {item.sample && (
                   <p className="meta mt-2 uppercase tracking-wider">Sample / placeholder</p>
                 )}
-                <p className="mt-4 max-w-2xl text-secondary">{item.description}</p>
-                <p className="meta mt-4">{item.technologies.join(" · ")}</p>
+                {item.description && (
+                  <p className="mt-4 max-w-2xl text-secondary">{item.description}</p>
+                )}
+                {item.technologies && (
+                  <p className="meta mt-4">{item.technologies.join(" · ")}</p>
+                )}
               </li>
             </Reveal>
           ))}

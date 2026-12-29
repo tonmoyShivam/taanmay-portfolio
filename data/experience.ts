@@ -3,12 +3,18 @@ export type ExperienceItem = {
   year: string;
   role: string;
   organization: string;
-  description: string;
-  technologies: string[];
+  description?: string;
+  technologies?: string[];
   sample?: boolean;
 };
 
 export const experience: ExperienceItem[] = [
+  {
+    id: "virtusa",
+    year: "Sep 2026 – Dec 2026",
+    role: "Cloud Intern",
+    organization: "Virtusa Consulting Services Pvt Ltd",
+  },
   {
     id: "openx",
     year: "2025",
