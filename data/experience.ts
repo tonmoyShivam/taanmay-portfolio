@@ -21,10 +21,10 @@ export const experience: ExperienceItem[] = [
     project: { title: "TicketDesk", href: "/work/ticketdesk" },
   },
   {
-    id: "openx",
+    id: "gyanx",
     year: "2025",
     role: "Software Engineering Technician (Cloud & AI)",
-    organization: "OpenX — EdTech Platform",
+    organization: "GyanX — EdTech Platform",
     description:
       "Worked on a child-centric educational web platform: AI-driven adaptive learning features, security safeguards, Docker containerization, and deployment collaboration with cross-functional teams.",
     technologies: ["Python", "Docker", "Cloud", "Git", "Web"],
